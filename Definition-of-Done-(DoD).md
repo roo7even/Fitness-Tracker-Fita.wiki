@@ -1,5 +1,5 @@
-1. Pārbaudīt uz jaunākās Android ierīcēm
-1. Pārbaudīt vai aplikācija ielādē saglabātos datus
+1. Pārbaudīts uz jaunākām Android ierīcēm
+1. Pārbaudīts vai aplikācija ielādē saglabātos datus
 1. Vai iespējams saglabāt datus mākonī
 1. Vai aplikācija strāda "locked mode"
 1. Ir publicēta testeriem
