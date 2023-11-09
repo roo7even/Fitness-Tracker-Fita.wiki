@@ -1,7 +1,7 @@
 # Fitness Tracker Wiki
 
 * [Definition of Ready (DoR)](https://github.com/wraithking/Agriculture-website/wiki/Definition-of-Ready-(DoR))
-* [Dfinition of Done (DoD)](https://github.com/wraithking/Agriculture-website/wiki/Definition-of-Done-(DoD))
+* [Definition of Done (DoD)](https://github.com/roo7even/Fitness-Tracker-Fita/wiki/Definition-of-Done-(DoD))
 * [Acceptance criteria (AC)]()
 
 ## Dokumentācija
